@@ -209,3 +209,17 @@ footer{background:var(--ink);color:#aeb6bf;padding-block:52px 32px}
 .wfloat{position:fixed;right:20px;bottom:20px;z-index:60;width:52px;height:52px;border-radius:50%;background:#1f8f4e;display:grid;place-items:center;box-shadow:0 10px 26px -8px rgba(31,143,78,.7)}
 .wfloat svg{width:27px;height:27px;fill:#fff}
 :focus-visible{outline:2px solid var(--navy);outline-offset:2px}
+
+/* Prova real - depoimentos */
+.proof{background:var(--card);border-top:1px solid var(--line);margin-top:56px}
+.proof-in{max-width:var(--read);margin:0 auto;padding:56px 24px}
+.proof .eyebrow{font-family:var(--mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--navy)}
+.proof h2{font-size:clamp(24px,3vw,32px);font-weight:600;color:var(--ink);margin-top:12px;line-height:1.2}
+.proof .psub{color:var(--muted);margin-top:12px;max-width:58ch}
+.proof-row{margin-top:30px;display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+.fb{margin:0}
+.fb img{width:100%;height:auto;border:1px solid var(--line2);border-radius:10px;box-shadow:0 8px 24px rgba(16,34,55,.09);display:block;background:#fff}
+.fb figcaption{font-family:var(--mono);font-size:12px;color:var(--muted);margin-top:10px;text-align:center;letter-spacing:.05em}
+.proof-foot{margin-top:28px;font-size:13px;color:var(--muted)}
+.proof-foot b{color:var(--ink)}
+@media(max-width:760px){.proof-row{grid-auto-flow:column;grid-template-columns:none;grid-auto-columns:80%;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;padding-bottom:10px}.fb{scroll-snap-align:center}}
